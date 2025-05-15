@@ -20,16 +20,16 @@
 
 To get started, follow the steps outlined below:
 
-1. **[Setup Guide](setup.md)**  
+1. **[Setup Guide](setup)**  
    Learn how to install all required dependencies (Python, Node.js, GraphicsMagick), clone the project, and prepare your environment.
 
-2. **[GUI Documentation](gui.md)**  
+2. **[GUI Documentation](gui)**  
    Use the graphical interface to run tasks without the terminal.
 
-3. **[Terminal Task Reference](terminal.md)**  
+3. **[Terminal Task Reference](terminal)**  
    Want full control? Run and customize tasks via the terminal using `gulp`.
 
-4. **[Configuration Reference](config.md)**  
+4. **[Configuration Reference](config)**  
    Deep dive into the powerful `config.json` options that control every part of the compiler.
 
 ---
