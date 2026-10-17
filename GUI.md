@@ -1,105 +1,59 @@
-# Staticus Website Compiler - GUI
+# GUI
+
+> Published from `wiki/compatibility/gui.md` at source commit `aee62109aa0b8e1fa9530b72a06ba8835a493861`. Do not edit this generated page directly.
+<!-- paf-wiki-output source=wiki/compatibility/gui.md commit=aee62109aa0b8e1fa9530b72a06ba8835a493861 digest=sha256:02837295a12b7932f08259b8efafab741b54b6bbb2ef97c61e43f586ab7929b9 -->
+
+
+This historical URL is preserved. Read the [original Staticus reference](Staticus-Website-Compiler-GUI) or the [current Synticore guide](Synticore-Builder-Guide).
+
+## Staticus Website Compiler - GUI
+
+[Continue to the original section](Staticus-Website-Compiler-GUI#staticus-website-compiler---gui).
 
 ## Overview
 
-This document outlines the details of the GUI application designed to manage and execute Gulp tasks within the Staticus Website Compiler. The GUI provides a user-friendly interface to select project directories and run predefined tasks efficiently.
-
----
+[Continue to the original section](Staticus-Website-Compiler-GUI#overview).
 
 ## Prerequisites
 
-Ensure that the **[Staticus Setup Page](./setup.md)** has been followed before running the GUI application.
-
----
+[Continue to the original section](Staticus-Website-Compiler-GUI#prerequisites).
 
 ## Manual Terminal Task Execution
 
-Review the **[Staticus Task Page](./task.md)** to find out about manual terminal task execution.
-
----
+[Continue to the original section](Staticus-Website-Compiler-GUI#manual-terminal-task-execution).
 
 ## Running the GUI Application
 
-1. **Navigate to the Staticus root directory.**
-2. **Execute the script:**
-    ```bash
-    python gui.py
-    ```
-3. The application window will launch with the title **"Staticus Website Compiler"**.
-
----
+[Continue to the original section](Staticus-Website-Compiler-GUI#running-the-gui-application).
 
 ## User Interface Components
 
+[Continue to the original section](Staticus-Website-Compiler-GUI#user-interface-components).
+
 ### Project Directory Selection
 
-- **Dropdown Menu:** Lists recently used directories.
-- **Browse Button (🔍):** Opens a file dialog to select a directory.
-- **Open Button (📂):** Opens the selected directory in the file explorer.
-- **Terminal Button (>_):** Opens a terminal window at the selected directory.
-
-| User Action                      | GUI Response                                |
-| -------------------------------- | ------------------------------------------- |
-| Select a directory from dropdown | Updates configuration and validates content |
-| Click "Browse" button            | Opens a dialog to pick a directory          |
-| Click "Open" button              | Opens selected directory in file explorer   |
-| Click "Terminal" button          | Opens a terminal at the selected location   |
-
----
+[Continue to the original section](Staticus-Website-Compiler-GUI#project-directory-selection).
 
 ### Task Execution
 
-- **Task Buttons:** Each button represents a Gulp task.
-- **Hover Tooltips:** Show task descriptions and commands.
-
-| User Action         | GUI Response                    |
-| ------------------- | ------------------------------- |
-| Click a task button | Runs the selected Gulp task     |
-| Hover over a button | Displays the command to execute |
-
----
+[Continue to the original section](Staticus-Website-Compiler-GUI#task-execution).
 
 ### Execution Status
 
-Displays real-time updates such as:
-
-- "Task 'build' selected."
-- "Invalid directory selected."
-- Error messages if an issue occurs.
-
----
+[Continue to the original section](Staticus-Website-Compiler-GUI#execution-status).
 
 ## Configuration Handling
 
-- The GUI reads from `settings.json` to manage directories and settings.
-- **Recent Directories:** Automatically filters out invalid directories.
-- **Customization Options:**
-  - `dir_recent_max`: Limits the number of recent directories remembered (default: 10).
-
----
+[Continue to the original section](Staticus-Website-Compiler-GUI#configuration-handling).
 
 ## Error Handling
 
-- If an error occurs (e.g., missing `config.json`), an error message is displayed.
-- Errors and warnings are logged for troubleshooting.
-
-**Common Errors:**
-
-1. **"Config file not found"** → Ensure `config.json` exists in the selected directory.
-2. **"Error running Gulp task"** → Verify Node.js and Gulp installations.
-3. **"Invalid directory selected"** → Ensure the directory contains required files.
-
----
+[Continue to the original section](Staticus-Website-Compiler-GUI#error-handling).
 
 ## Example Workflow
 
-1. Launch the GUI using `python gui.py`.
-2. Select or browse a valid project directory.
-3. Choose a task from the UI (e.g., `build`).
-4. Monitor execution status in the GUI.
-5. Open logs if debugging is needed.
-
----
+[Continue to the original section](Staticus-Website-Compiler-GUI#example-workflow).
 
 ## Conclusion
-The GUI simplifies the process of managing and executing Gulp tasks, offering logging, error handling, and directory management features. If any issues arise, refer to the logs for troubleshooting.
+
+[Continue to the original section](Staticus-Website-Compiler-GUI#conclusion).
